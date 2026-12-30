@@ -6,7 +6,7 @@ Semantic term relationships for WordPress: inclusions, synonyms, redirects, term
 
 Term inclusions and synonyms mean a post tagged "React" automatically surfaces in the archives for "JavaScript", "Frontend", and any other term that includes it — without re-tagging. A denormalized search index keeps archives and search fast. The same relationships govern archive queries, the related posts shortcode, the search widget, and the REST API.
 
-For cross-site content — fetching related posts from peer WordPress sites, RSS/Atom feeds, and external knowledge-base link types (Wikidata, GeoNames, etc.) — see the companion plugin [TermConnect](https://hypertaxonomy.org/termconnect/), which extends HyperTaxonomy's term vocabulary across the web.
+For cross-site content — fetching related posts from peer WordPress sites, RSS/Atom feeds, and external knowledge-base link types (Wikidata, GeoNames, etc.) — see the companion plugin [TermConnect](https://wordpress.org/plugins/termconnect/), which extends HyperTaxonomy's term vocabulary across the web.
 
 ## Installation
 
